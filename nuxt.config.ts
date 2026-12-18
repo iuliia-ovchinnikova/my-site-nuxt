@@ -5,6 +5,7 @@ export default defineNuxtConfig({
     plugins: [tsconfigPaths()]
   },
   app: {
+    baseURL: 'https://github.com/iuliia-ovchinnikova/my-site-nuxt.git'
     head: {
       link: [
         {
