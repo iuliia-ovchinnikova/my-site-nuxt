@@ -1,0 +1,150 @@
+.cover { 
+  .container();
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+ 
+  &__glare {
+  position: relative;   
+ }
+ .blic {
+ position: absolute;    
+ top: 45%;
+ left: 55%; 
+ transform: translate(-55%, -45%);                 
+ z-index: 1;
+ width: 110%;               /* размер пятна */
+ height: 110%;
+ background: radial-gradient(
+    circle,
+    rgb(142, 1, 36, 1) 30%, transparent 50% );
+  filter: blur(80px);         /* мягкий эффект */
+  mix-blend-mode: screen;     /* свечение на тёмном фоне */
+  pointer-events: none;       /* клики проходят сквозь блик */
+}
+ &__title {
+   position: absolute;
+   font-family: Moderustic, ExtraBold; 
+   letter-spacing: -2%;
+   font-size: 190px;
+   font-weight: 700;
+   background: #FFFFFF;
+  -webkit-background-clip: text;
+   background-clip: text;
+   color: transparent;
+   margin: 0;
+   z-index: 1;
+ }
+ &__subtitle {
+   position: absolute;
+   top: 30%;
+   left: 35%;
+   font-family: Moderustic, ExtraBold; 
+   letter-spacing: -2%;
+   font-size: 140px; 
+   font-weight: 700;
+   color: #8E0124;
+   margin: 0;
+   padding: 0;
+   z-index: 2;
+ }
+&__tag {
+  position: absolute;
+  top: 38%;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-size: 22px;
+  padding: 20px 40px;
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.1);
+  height: 73px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  font-family: 'Open Sans', Bold;
+  font-weight: 500;
+}
+&__offer {
+  position: absolute;
+  top: 60%;
+  left: 60%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  justify-content: center;
+  text-align: left;
+  max-width: 550px;
+  padding: 20px 34px;
+  color: #FFFFFF;
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  box-sizing: border-box;
+  border-radius: 10px;
+  font-family: 'Open Sans', regular;
+  font-weight: 300;
+  z-index: 2;  
+}
+&__text {
+ color: #FFFFFF; 
+ font-size: 22px;
+ margin: 0;
+}
+&__btn {
+  position: absolute;
+  top: 80%;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #ffffff; 
+  border: none;
+  border-radius: 38px;
+  color: #000000;
+  font-family: 'Open Sans', Bold;
+  font-weight: 700;
+  font-size: 20px;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+  &:hover {
+  background-color: #FF82A1; 
+  }
+}
+.btn-icon-circle {
+  background: url("/Group 794.svg") no-repeat right 1px center;
+ width: 70px;
+ height: 70px;
+}
+&__laptop-wrap {
+  display: flex;
+  margin-top: 135px;
+  justify-content: center;
+  align-items: center; 
+}
+&__img {
+ width: 100%; 
+ max-width: 886px;
+ object-fit: cover;
+ z-index: 2;
+ }   
+
+ .blic2 {
+ position: absolute; 
+ top: 30%;   
+ left: 0%; 
+ transform: translate(-50%, -5%);                 
+ z-index: 1;
+ width: 250%;               /* размер пятна */
+ height: 100%;
+ background: radial-gradient(
+    circle,
+    rgba(99, 28, 222, 0.4) 0%, transparent 50% );
+  filter: blur(60px);         /* мягкий эффект */
+  mix-blend-mode: screen;     /* свечение на тёмном фоне */
+  pointer-events: none;       /* клики проходят сквозь блик */
+}
+&__star {
+position: absolute;    
+ top: 0%;
+ left: 80%;                
+ z-index: 1;
+}
+}

@@ -1,0 +1,22 @@
+{
+  "name": "my-site-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^4.6.2",
+    "vue": "^3.5.44",
+    "vue-router": "^5.4.0"
+  },
+  "devDependencies": {
+    "less": "^4.9.1",
+    "less-loader": "^13.0.0",
+    "vite-tsconfig-paths": "^6.1.1"
+  }
+}
